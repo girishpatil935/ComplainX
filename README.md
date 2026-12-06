@@ -12,21 +12,23 @@ The FastAPI/PostgreSQL backend supports audio upload and retrieval, Faster-Whisp
 
 ### 1. Admin Dashboard – Overview
 
-![ComplainX Dashboard](screenshots/Screenshot%202026-12-06%20132407.png)
+![Admin Dashboard](screenshots/Admin%20Dashboard.png)
 
-### 2. Complaints Management
+### 2. Complaint Details
 
-![Complaints Management](screenshots/Screenshot%202026-12-06%20132417.png)
+![Complaint Details](screenshots/complaint%20details%20dashboard.png)
 
-### 3. Audio Intake
+### 3. Complaints Management – Overview
 
-![Audio Intake](screenshots/Screenshot%202026-12-06%20131425.png)
+![Complaints Dashboard](screenshots/complaints%20dashboard.png)
 
-### 4. Transcription and Analysis
+### 4. Complaints Management – Additional View
 
-![Audio Processing](screenshots/Screenshot%202026-12-06%20132342.png)
+![Complaints Dashboard 2](screenshots/complaints%20dashboard%202.png)
 
-![Gemini Analysis Results](screenshots/Screenshot%202026-12-06%20132349.png)
+### 5. New Complaint – Audio Intake
+
+![New Complaint](screenshots/new%20complaint%20dashboard.png)
 
 ---
 
@@ -66,9 +68,32 @@ The FastAPI/PostgreSQL backend supports audio upload and retrieval, Faster-Whisp
 
 The project is organized into separate frontend and backend modules.
 
-![Project Root Structure](screenshots/image(20261206-075805).png)
-
-![Backend and Frontend Structure](screenshots/image(20261206-075833).png)
+```text
+ComplainX/
+│
+├── backend/
+│   ├── app/
+│   ├── tests/
+│   ├── storage/
+│   ├── requirements.txt
+│   └── .env.example
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── .env.example
+│
+├── screenshots/
+│   ├── Admin Dashboard.png
+│   ├── complaint details dashboard.png
+│   ├── complaints dashboard 2.png
+│   ├── complaints dashboard.png
+│   └── new complaint dashboard.png
+│
+├── .gitignore
+└── README.md
+```
 
 ---
 
