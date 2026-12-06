@@ -35,3 +35,6 @@ Thumbs.db
 # Ignore all Markdown documentation except README
 *.md
 !README.md
+
+# Screenshots
+screenshots/
