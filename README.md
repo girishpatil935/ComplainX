@@ -16,7 +16,7 @@ The FastAPI/PostgreSQL backend supports audio upload and retrieval, Faster-Whisp
 
 ### 2. Complaint Details
 
-![Complaint Details](D:\ComplainX\screenshots\complaint deatils dashboard.png)
+![Complaint Details](screenshots/complaint%20details%20dashboard.png)
 
 ### 3. Complaints Management – Overview
 
